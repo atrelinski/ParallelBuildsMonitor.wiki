@@ -217,8 +217,16 @@ Build timing is:
 ========== Rebuild All: 0 succeeded, 1 failed, 0 skipped ==========
 ```
 
+
 ## 15) Saving "Build Timing" to csv
 See point "Showing "Build Timing" under tool tip"
+
+
+## 16) Verify if graphs doesn't slowdown build
+
+
+## 17) Collecting CPU and HDD performance points in constant time intervals
+
 
 
 
