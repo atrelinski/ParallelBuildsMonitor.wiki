@@ -37,8 +37,28 @@ Painting critical path in yellow color
 ![AddSolutionNameAndTimeInFirstRow](https://github.com/atrelinski/ParallelBuildsMonitor/blob/wiki/wiki/AddSolutionNameAndTimeInFirstRow.png)
 
 
-## 10) Showing "Build Timing" under tool tip
+## 10) Add tooltip explaining meaning done numbers
+![Done](https://github.com/atrelinski/ParallelBuildsMonitor/blob/wiki/wiki/Done.png)
+
+
+## 11) Add number of cores in CPU graph
+
+
+## 12) Add average for HDD
+Is it possible?
+
+
+## 13) Add traditional/SSD info in HDD graph
+Is it possible?
+
+
+## 14) Showing "Build Timing" under tool tip
 Menu Tools → Options → Projects and Solutions → VC++ Project Settings → Build Timing should work.
+Mostly care about values:
+- linking time
+- compilation time
+- post build step time
+Not shown below
 
 Build timing is:
 ```1>------ Rebuild All started: Project: junk-finddir, Configuration: Debug Win32 ------
@@ -93,6 +113,12 @@ Build timing is:
 1>        4 ms  SetEnv                                     7 calls
 1>       20 ms  VCMessage                                  1 calls
 1>       38 ms  CppClean                                   1 calls
-========== Rebuild All: 0 succeeded, 1 failed, 0 skipped ==========```
+========== Rebuild All: 0 succeeded, 1 failed, 0 skipped ==========
+```
+
+## 15) Saving "Build Timing" to csv
+See point "Showing "Build Timing" under tool tip"
+
+
 
 
