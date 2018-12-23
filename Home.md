@@ -4,6 +4,7 @@ Random order
 
 
 # 1) Copy to Clipboard
+https://github.com/atrelinski/ParallelBuildsMonitor/blob/master/Resources/ParallelBuildsMonitorWindowPreview.png
 
 # 2) Sorting
 
