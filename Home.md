@@ -11,7 +11,7 @@ Random order
 ![Sorting](https://github.com/atrelinski/ParallelBuildsMonitor/blob/wiki/wiki/Sorting.png)
 
 
-## 3) Solution name in saved file name
+## 3) DONE: Solution name in saved file name
 ![SlnInSavedFile](https://github.com/atrelinski/ParallelBuildsMonitor/blob/wiki/wiki/SlnInSavedFile.png)
 
 
@@ -23,13 +23,13 @@ Random order
 ![KeyBoardShortcuts](https://github.com/atrelinski/ParallelBuildsMonitor/blob/wiki/wiki/KeyBoardShortcuts.png)
 
 
-## 6) Dark theme for menu
+## 6) DONE: Dark theme for menu
 
 
 ## 7) Menu as standard menu not as pop-up context menu
 
 
-## 8) Marking critical path
+## 8) DONE: Marking critical path
 Painting critical path in yellow color
 
 
