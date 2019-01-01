@@ -1,3 +1,11 @@
+# Known issues
+## A) Double new lines in ReleaseNotes.txt when accessing through VS -> Extensions
+## B) Missing GettingStarted.txt when accessing through VS -> Extensions
+## C) On some machines SDD/Rotational detection maybe is not working (no prof for this, need to check)
+
+.
+
+
 # Planned changes
 List of planned changes to PBM
 Random order
@@ -33,7 +41,7 @@ Random order
 Painting critical path in yellow color
 
 
-## 9) Add Solution name and time to graph
+## 9) DONE: Add Solution name and time to graph
 ![AddSolutionNameAndTimeInFirstRow](https://github.com/atrelinski/ParallelBuildsMonitor/blob/wiki/wiki/AddSolutionNameAndTimeInFirstRow.png)
 
 
@@ -41,14 +49,14 @@ Painting critical path in yellow color
 ![Done](https://github.com/atrelinski/ParallelBuildsMonitor/blob/wiki/wiki/Done.png)
 
 
-## 11) Add number of cores in CPU graph
+## 11) DONE: Add number of cores in CPU graph
 
 
 ## 12) Add average for HDD
 Is it possible?
 
 
-## 13) Add traditional/SSD info in HDD graph
+## 13) DONE: Add traditional/SSD info in HDD graph
 Is it possible?
 
 
