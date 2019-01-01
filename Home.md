@@ -241,5 +241,6 @@ Partially done in 1.7+ at 2019-01-01
 ## 18) Show Elapsed Times for projects in progress
 
 
+## 19) Show Elapsed Times even for very short project builds
 
 
