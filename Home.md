@@ -1,7 +1,7 @@
 # Known issues
-### A) Double new lines in ReleaseNotes.txt when accessing through VS -> Extensions
+#### A) Double new lines in ReleaseNotes.txt when accessing through VS -> Extensions
 ### B) Missing GettingStarted.txt when accessing through VS -> Extensions
-### C) On some machines SDD/Rotational detection maybe is not working (no prof for this, just need to check)
+#### C) On some machines SDD/Rotational detection maybe is not working (no prof for this, just need to check)
 
 .
 
@@ -231,10 +231,14 @@ See point "Showing "Build Timing" under tool tip"
 
 
 ## 16) Verify if graphs doesn't slowdown build
+Partially done. 1.7+ doesn't slow more than 1.7 (verified 2019-01-01)
 
 
 ## 17) Collecting CPU and HDD performance points in constant time intervals
+Partially done in 1.7+ at 2019-01-01
 
+
+## 18) Show Elapsed Times for projects in progress
 
 
 
