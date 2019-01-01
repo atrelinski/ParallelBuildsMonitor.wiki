@@ -1,6 +1,6 @@
 # Known issues
 #### A) Double new lines in ReleaseNotes.txt when accessing through VS -> Extensions
-### B) Missing GettingStarted.txt when accessing through VS -> Extensions
+#### B) Missing GettingStarted.txt when accessing through VS -> Extensions
 #### C) On some machines SDD/Rotational detection maybe is not working (no prof for this, just need to check)
 
 .
