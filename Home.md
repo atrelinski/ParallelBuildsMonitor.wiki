@@ -24,6 +24,12 @@ Random order
 
 
 ## 4) Save as .csv
+- save projects build time
+- DONE: save Critical Path 
+- save CPU and HDD performance data
+- save all project dependencies
+
+
 ![SaveAsCsv](https://github.com/atrelinski/ParallelBuildsMonitor/blob/wiki/wiki/SaveAsCsv.png)
 
 
@@ -45,7 +51,7 @@ Painting critical path in yellow color
 ![AddSolutionNameAndTimeInFirstRow](https://github.com/atrelinski/ParallelBuildsMonitor/blob/wiki/wiki/AddSolutionNameAndTimeInFirstRow.png)
 
 
-## 10) Add tooltip explaining meaning done numbers
+## 10) Add tooltip explaining meaning "Done" numbers
 ![Done](https://github.com/atrelinski/ParallelBuildsMonitor/blob/wiki/wiki/Done.png)
 
 
