@@ -281,9 +281,11 @@ Double click on Gantt move to Output/Build window to line with Task Performance,
 
 
 ## 1) Can PBM be run on VS without gui to collect data?
+Compilation Server usage case
 
 
 ## 2) Store summary time for solution for all builds on particular machine 
+Compilation Server usage case
 
 
 
