@@ -253,3 +253,37 @@ Partially done in 1.7+ at 2019-01-01
 ## 20) Run "Code Analysis" and fix errors/warnings
 
 
+## 21) Double click on Gantt 
+Double click on Gantt move to Output/Build window to line with Task Performance, or project start line
+
+
+## 22) Enable/Disable "Build Timings" in pup-up context menu
+
+
+## 23) PBM installation should enable "Build Timings"
+
+
+## 24) Are we able to check how much time pre- and post- build step for C# project took?
+
+
+## 25) Better organize files and directories in Git
+
+
+## 26) Update marketplace page
+
+.
+
+.
+
+.
+
+# Ideas for v1.9
+
+
+## 1) Can PBM be run on VS without gui to collect data?
+
+
+## 2) Store summary time for solution for all builds on particular machine 
+
+
+
