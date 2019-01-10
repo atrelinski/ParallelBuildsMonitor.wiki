@@ -250,3 +250,6 @@ Partially done in 1.7+ at 2019-01-01
 ## 19) Show Elapsed Times even for very short project builds
 
 
+## 20) Run "Code Analysis" and fix errors/warnings
+
+
