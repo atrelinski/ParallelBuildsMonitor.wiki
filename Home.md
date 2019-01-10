@@ -6,7 +6,7 @@
 .
 
 
-# Planned changes
+# Planned changes to v1.8
 List of planned changes to PBM
 Random order
 
