@@ -17,7 +17,7 @@ List of planned changes to PBM in Random order
 ***
 
 
-## 1) Create unit test to cover whole save to .csv
+## 1) DONE: Create unit test to cover whole save to .csv
 
 
 ## 2) Create unit test to cover whole save to .png
@@ -63,7 +63,7 @@ Done in 1.7+ at 2019-01-01
 ## 13) Run "Code Analysis" and fix errors/warnings
 
 
-## 14) Better organize files and directories in Git
+## 14) DONE: Better organize files and directories in Git
 
 
 ## 15) Update marketplace page
