@@ -56,16 +56,20 @@ Partially done. 1.7+ doesn't slow more than 1.7 (verified 2019-01-01)
 Done in 1.7+ at 2019-01-01
 
 
-## 12) Remove trailing zeros (0) in front of build project order number (e.g. "001>")
+## 12) DONE: Saving "Build Timing" to csv
+["Build Timing" Page](https://github.com/atrelinski/ParallelBuildsMonitor/wiki/%22Build-Timing%22)
 
 
-## 13) Run "Code Analysis" and fix errors/warnings
+## 13) DONE: Better organize files and directories in Git
 
 
-## 14) DONE: Better organize files and directories in Git
+## 14) Remove trailing zeros (0) in front of build project order number (e.g. "001>")
 
 
-## 15) Update marketplace page
+## 15) Run "Code Analysis" and fix errors/warnings
+
+
+## 16) Update marketplace page
 
 
 .
@@ -119,10 +123,10 @@ Is it possible?
 
 
 ## 8) Showing "Build Timing" under tool tip
+["Build Timing" Page](https://github.com/atrelinski/ParallelBuildsMonitor/wiki/%22Build-Timing%22)
 
 
-## 9) Saving "Build Timing" to csv
-See point "Showing "Build Timing" under tool tip"
+## 9) Pass BuildOrderNumber as "uint" not as "int"
 
 
 ## 10) RAM usage
@@ -165,7 +169,6 @@ Names format for Methods, Method Arguments, Class Members, Local Variables
 
 Method arguments as interfaces (currently Class.Method(Dictionary<int,int> arg), should be Class.Method(IDictionary<int,int> arg)
 
-## 22) Pass BuildOrderNumber as "uint" not as "int"
 
 .
 
