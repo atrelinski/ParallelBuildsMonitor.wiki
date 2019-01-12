@@ -322,6 +322,12 @@ Is slowdown is minimal, probably this is over-investing that need to be maintain
 
 ## 20) Capture "Build Timing" for "Target" and "Project" categories
 
+
+## 21) Introduce Codding Standard
+
+
+## 22) Pass BuildOrderNumber as "uint" not as "int"
+
 .
 
 .
