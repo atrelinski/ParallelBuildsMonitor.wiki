@@ -323,8 +323,10 @@ Is slowdown is minimal, probably this is over-investing that need to be maintain
 ## 20) Capture "Build Timing" for "Target" and "Project" categories
 
 
-## 21) Introduce Codding Standard
+## 21) Introduce Codding Standard and update sources
+Names format for Methods, Method Arguments, Class Members, Local Variables
 
+Method arguments as interfaces (currently Class.Method(Dictionary<int,int> arg), should be Class.Method(IDictionary<int,int> arg)
 
 ## 22) Pass BuildOrderNumber as "uint" not as "int"
 
