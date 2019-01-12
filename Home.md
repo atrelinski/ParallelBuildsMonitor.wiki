@@ -12,6 +12,10 @@
 List of planned changes to PBM
 Random order
 
+## 0) Create unit test to cover whole save to .csv
+
+## 00) Create unit test to cover whole save to .png
+Is it possible?
 
 ## 1) Copy to Clipboard
 ![CopyToClipboard](https://github.com/atrelinski/ParallelBuildsMonitor/blob/wiki/wiki/CopyToClipboard.png)
@@ -288,10 +292,10 @@ Double click on Gantt move to Output/Build window to line with Task Performance,
 
 .
 
-# Ideas for v1.9
+# Ideas for v1.10
 
 
-## 1) Can PBM be run on VS without gui to collect data?
+## 1) Can PBM be run on VS without GUI to collect data?
 Compilation Server usage case
 
 
