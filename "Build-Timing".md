@@ -2,11 +2,9 @@
 
 "Build Timing" is only available for C++ projects.
 
-Turning on "Build Timing":
+Turning on "Build Timing": Menu Tools → Options → Projects and Solutions → VC++ Project Settings → Build Timing should work.
 
-Menu Tools → Options → Projects and Solutions → VC++ Project Settings → Build Timing should work.
-
-Pre- and Post- Build steps time is also available (but not shown in below snapshot, due to empty pre- and post- steps)
+Pre- and Post- Build steps time is also available (but not shown in below snapshot, due to empty pre- and post- steps for 6> project)
 
 "Build Timing" is:
 ```1>------ Rebuild All started: Project: junk-finddir, Configuration: Debug Win32 ------
