@@ -36,7 +36,6 @@ Is it possible?
 
 
 ## 6) DONE: Marking critical path
-Painting critical path in yellow color
 
 
 ## 7) DONE: Add Solution name and time to graph
