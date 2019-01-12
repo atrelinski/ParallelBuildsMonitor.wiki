@@ -150,7 +150,9 @@ Double click on Gantt move to Output/Build window to line with Task Performance,
 
 ## 16) Enable/Disable "Build Timings" in pup-up context menu
 Do we need this?
-Is slowdown is minimal, probably this is over-investing that need to be maintained.
+
+If slowdown is minimal, probably this is over-investing that need to be maintained.
+
 
 ## 17) PBM installation should enable "Build Timings"
 
