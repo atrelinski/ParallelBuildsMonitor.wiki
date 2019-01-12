@@ -12,10 +12,70 @@
 List of planned changes to PBM
 Random order
 
-## 0) Create unit test to cover whole save to .csv
+## 1) Create unit test to cover whole save to .csv
 
-## 00) Create unit test to cover whole save to .png
+
+## 2) Create unit test to cover whole save to .png
 Is it possible?
+
+
+## 3) DONE: Solution name in saved file name
+![SlnInSavedFile](https://github.com/atrelinski/ParallelBuildsMonitor/blob/wiki/wiki/SlnInSavedFile.png)
+
+
+## 4) DONE: Save Critical Path to .csv
+![SaveAsCsv](https://github.com/atrelinski/ParallelBuildsMonitor/blob/wiki/wiki/SaveAsCsv.png)
+
+
+## 5) DONE: Dark theme for menu
+
+
+## 6) DONE: Marking critical path
+Painting critical path in yellow color
+
+
+## 7) DONE: Add Solution name and time to graph
+![AddSolutionNameAndTimeInFirstRow](https://github.com/atrelinski/ParallelBuildsMonitor/blob/wiki/wiki/AddSolutionNameAndTimeInFirstRow.png)
+
+
+## 8) DONE: Add number of cores in CPU graph
+
+
+## 9) DONE: Add traditional/SSD info in HDD graph
+
+
+## 10) Verify if plugin doesn't slowdown build
+Partially done. 1.7+ doesn't slow more than 1.7 (verified 2019-01-01)
+
+
+## 17) DONE: Collecting CPU and HDD performance points in constant time intervals
+Done in 1.7+ at 2019-01-01
+
+
+## 18) Remove trailing zeros (0) in front of build project order number (e.g. "001>")
+
+
+## 19) Run "Code Analysis" and fix errors/warnings
+
+
+## 20) Better organize files and directories in Git
+
+
+## 21) Update marketplace page
+
+
+.
+
+.
+
+.
+
+.
+
+
+# Planned changes to v1.9
+List of planned changes to PBM
+Random order
 
 ## 1) Copy to Clipboard
 ![CopyToClipboard](https://github.com/atrelinski/ParallelBuildsMonitor/blob/wiki/wiki/CopyToClipboard.png)
@@ -25,54 +85,31 @@ Is it possible?
 ![Sorting](https://github.com/atrelinski/ParallelBuildsMonitor/blob/wiki/wiki/Sorting.png)
 
 
-## 3) DONE: Solution name in saved file name
-![SlnInSavedFile](https://github.com/atrelinski/ParallelBuildsMonitor/blob/wiki/wiki/SlnInSavedFile.png)
-
-
-## 4) Save as .csv
+## 3) Save to .csv
 - save projects build time
-- DONE: save Critical Path 
 - save CPU and HDD performance data
 - save all project dependencies
-
 
 ![SaveAsCsv](https://github.com/atrelinski/ParallelBuildsMonitor/blob/wiki/wiki/SaveAsCsv.png)
 
 
-## 5) Shortcuts
+## 4) Shortcuts
 ![KeyBoardShortcuts](https://github.com/atrelinski/ParallelBuildsMonitor/blob/wiki/wiki/KeyBoardShortcuts.png)
 
 
-## 6) DONE: Dark theme for menu
+
+## 5) Menu as standard menu not as pop-up context menu
 
 
-## 7) Menu as standard menu not as pop-up context menu
-
-
-## 8) DONE: Marking critical path
-Painting critical path in yellow color
-
-
-## 9) DONE: Add Solution name and time to graph
-![AddSolutionNameAndTimeInFirstRow](https://github.com/atrelinski/ParallelBuildsMonitor/blob/wiki/wiki/AddSolutionNameAndTimeInFirstRow.png)
-
-
-## 10) Add tooltip explaining meaning "Done" numbers
+## 6) Add tooltip explaining meaning "Done" numbers
 ![Done](https://github.com/atrelinski/ParallelBuildsMonitor/blob/wiki/wiki/Done.png)
 
 
-## 11) DONE: Add number of cores in CPU graph
-
-
-## 12) Add average for HDD
+## 7) Add average for HDD
 Is it possible?
 
 
-## 13) DONE: Add traditional/SSD info in HDD graph
-Is it possible?
-
-
-## 14) Showing "Build Timing" under tool tip
+## 8) Showing "Build Timing" under tool tip
 Menu Tools → Options → Projects and Solutions → VC++ Project Settings → Build Timing should work.
 Mostly care about values:
 - linking time
@@ -237,45 +274,8 @@ Build timing is:
 ========== Rebuild All: 0 succeeded, 1 failed, 0 skipped ==========
 ```
 
-
 ## 15) Saving "Build Timing" to csv
 See point "Showing "Build Timing" under tool tip"
-
-
-## 16) Verify if graphs doesn't slowdown build
-Partially done. 1.7+ doesn't slow more than 1.7 (verified 2019-01-01)
-
-
-## 17) Collecting CPU and HDD performance points in constant time intervals
-Partially done in 1.7+ at 2019-01-01
-
-
-## 18) Show Elapsed Times for projects in progress
-
-
-## 19) Show Elapsed Times even for very short project builds
-
-
-## 20) Run "Code Analysis" and fix errors/warnings
-
-
-## 21) Double click on Gantt 
-Double click on Gantt move to Output/Build window to line with Task Performance, or project start line
-
-
-## 22) Enable/Disable "Build Timings" in pup-up context menu
-
-
-## 23) PBM installation should enable "Build Timings"
-
-
-## 24) Are we able to check how much time pre- and post- build step for C# project took?
-
-
-## 25) Better organize files and directories in Git
-
-
-## 26) Update marketplace page
 
 
 ## 27) RAM usage
@@ -284,7 +284,27 @@ Double click on Gantt move to Output/Build window to line with Task Performance,
 ## 28) VS2019 support
 
 
-## 29) Remove trailing zeros (0) in front of build project order number (e.g. "001>")
+## 17) Collecting CPU and HDD performance in separate thread and in constant time intervals
+
+## 18) Show Elapsed Times for projects in progress
+
+
+## 19) Show Elapsed Times even for very short project builds
+
+
+## 21) Double click on Gantt 
+Double click on Gantt move to Output/Build window to line with Task Performance, or project start line
+
+
+## 22) Enable/Disable "Build Timings" in pup-up context menu
+Do we need this?
+Is slowdown is minimal, probably this is over-investing that need to be maintained.
+
+## 23) PBM installation should enable "Build Timings"
+
+
+## 24) Are we able to check how much time pre- and post- build step for C# project took?
+
 
 .
 
