@@ -9,8 +9,13 @@
 
 
 # Planned changes to v1.8
-List of planned changes to PBM
-Random order
+Goal for v1.8 is: *A) Save reports for comparison after improvements B) Reveal bottlenecks and their causes*
+
+List of planned changes to PBM in Random order
+
+
+***
+
 
 ## 1) Create unit test to cover whole save to .csv
 
@@ -48,20 +53,20 @@ Painting critical path in yellow color
 Partially done. 1.7+ doesn't slow more than 1.7 (verified 2019-01-01)
 
 
-## 17) DONE: Collecting CPU and HDD performance points in constant time intervals
+## 11) DONE: Collecting CPU and HDD performance points in constant time intervals
 Done in 1.7+ at 2019-01-01
 
 
-## 18) Remove trailing zeros (0) in front of build project order number (e.g. "001>")
+## 12) Remove trailing zeros (0) in front of build project order number (e.g. "001>")
 
 
-## 19) Run "Code Analysis" and fix errors/warnings
+## 13) Run "Code Analysis" and fix errors/warnings
 
 
-## 20) Better organize files and directories in Git
+## 14) Better organize files and directories in Git
 
 
-## 21) Update marketplace page
+## 15) Update marketplace page
 
 
 .
@@ -74,8 +79,13 @@ Done in 1.7+ at 2019-01-01
 
 
 # Planned changes to v1.9
-List of planned changes to PBM
-Random order
+Goal for v1.9 is: *Usability and more data collection*
+
+List of planned changes to PBM in Random order
+
+
+***
+
 
 ## 1) Copy to Clipboard
 ![CopyToClipboard](https://github.com/atrelinski/ParallelBuildsMonitor/blob/wiki/wiki/CopyToClipboard.png)
@@ -274,37 +284,43 @@ Build timing is:
 ========== Rebuild All: 0 succeeded, 1 failed, 0 skipped ==========
 ```
 
-## 15) Saving "Build Timing" to csv
+## 9) Saving "Build Timing" to csv
 See point "Showing "Build Timing" under tool tip"
 
 
-## 27) RAM usage
+## 10) RAM usage
 
 
-## 28) VS2019 support
+## 11) VS2019 support
 
 
-## 17) Collecting CPU and HDD performance in separate thread and in constant time intervals
-
-## 18) Show Elapsed Times for projects in progress
+## 12) Collecting CPU and HDD performance in separate thread and in constant time intervals
 
 
-## 19) Show Elapsed Times even for very short project builds
+## 13) Show Elapsed Times for projects in progress
 
 
-## 21) Double click on Gantt 
+## 14) Show Elapsed Times even for very short project builds
+
+
+## 15) Double click on Gantt 
 Double click on Gantt move to Output/Build window to line with Task Performance, or project start line
 
 
-## 22) Enable/Disable "Build Timings" in pup-up context menu
+## 16) Enable/Disable "Build Timings" in pup-up context menu
 Do we need this?
 Is slowdown is minimal, probably this is over-investing that need to be maintained.
 
-## 23) PBM installation should enable "Build Timings"
+## 17) PBM installation should enable "Build Timings"
 
 
-## 24) Are we able to check how much time pre- and post- build step for C# project took?
+## 18) Are we able to check how much time pre- and post- build step for C# project took?
 
+
+## 19) Collect "Build Timing" in other languages than English
+
+
+## 20) Capture "Build Timing" for "Target" and "Project" categories
 
 .
 
@@ -313,7 +329,9 @@ Is slowdown is minimal, probably this is over-investing that need to be maintain
 .
 
 # Ideas for v1.10
+Possible Goal for v1.10 is: *Ability to collect data on servers (compilation without GUI)*
 
+***
 
 ## 1) Can PBM be run on VS without GUI to collect data?
 Compilation Server usage case
@@ -323,4 +341,5 @@ Compilation Server usage case
 Compilation Server usage case
 
 
+## 3) What "calls" means in "Build Timing" output report?
 
