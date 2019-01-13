@@ -166,7 +166,11 @@ If slowdown is minimal, probably this is over-investing that need to be maintain
 ## 20) Capture "Build Timing" for "Target" and "Project" categories
 
 
-## 21) Introduce Codding Standard and update sources
+## 21) Add BT remark to .csv report
+When solution has c++ project and "Build Timing" is Off, add remark to .csv about enabling it
+
+
+## 22) Introduce Codding Standard and update sources
 Names format for Methods, Method Arguments, Class Members, Local Variables
 
 Method arguments as interfaces (currently Class.Method(Dictionary<int,int> arg), should be Class.Method(IDictionary<int,int> arg)
