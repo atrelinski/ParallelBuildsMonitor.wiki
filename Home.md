@@ -65,13 +65,21 @@ Only VS English is supported!
 ## 13) DONE: Better organize files and directories in Git
 
 
-## 14) Remove trailing zeros (0) in front of build project order number (e.g. "001>")
+## 14) Add Help page
+Help or maybe "Help and FAQ".
+
+Provide link under context menu
+
+Suggested address: https://github.com/KrzysztofBuchacz/ParallelBuildsMonitor/wiki (page need to be created first)
 
 
-## 15) Run "Code Analysis" and fix errors/warnings
+## 15) Remove trailing zeros (0) in front of build project order number (e.g. "001>")
 
 
-## 16) Update marketplace page
+## 16) Run "Code Analysis" and fix errors/warnings
+
+
+## 17) Update marketplace page
 
 
 .
