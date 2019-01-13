@@ -4,7 +4,7 @@
 #### C) On some machines SDD/Rotational detection maybe is not working (no prof for this, just need to check)
 #### D) Fix CPU inconsistency. In header there is "Cores: 2" in summary there is "Done (53% of 4 CPUs)"
 #### E) Debug.Assert(false, "Missing project in finishedBuilds collection. Critical path will be drawn incorrectly!") followed by exception when: 1) Open VS 2) Start rebuild 3) Activate PBM window
-#### F) Verify crash when resizing goes to 0
+#### F) DONE: Verify crash when resizing goes to 0
 
 .
 
