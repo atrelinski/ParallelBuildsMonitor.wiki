@@ -74,7 +74,7 @@ Provide link under context menu
 Suggested address: https://github.com/KrzysztofBuchacz/ParallelBuildsMonitor/wiki (page need to be created first)
 
 
-## 15) Remove trailing zeros (0) in front of build project order number (e.g. "001>")
+## 15) DONE: Remove trailing zeros (0) in front of build project order number (e.g. "001>")
 
 
 ## 16) First experience
@@ -82,7 +82,10 @@ Is it possible just show PBM window instead of writing everywhere how to show it
 
 
 ## 16) Show Slider
-Show vertical slider even if not necessary - Gantt looking strange
+Show vertical slider even if not necessary - Gantt looking strange without it
+
+
+## 17) DONE: Show Elapsed Times for projects in progress
 
 
 ## 20) Run "Code Analysis" and fix errors/warnings
@@ -155,9 +158,6 @@ Is it possible?
 
 
 ## 12) Collecting CPU and HDD performance in separate thread and in constant time intervals
-
-
-## 13) Show Elapsed Times for projects in progress
 
 
 ## 14) Show Elapsed Times even for very short project builds
