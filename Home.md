@@ -59,6 +59,8 @@ Done in 1.7+ at 2019-01-01
 ## 12) DONE: Saving "Build Timing" to csv
 ["Build Timing" Page](https://github.com/atrelinski/ParallelBuildsMonitor/wiki/%22Build-Timing%22)
 
+Only VS English is supported!
+
 
 ## 13) DONE: Better organize files and directories in Git
 
