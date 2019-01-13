@@ -159,9 +159,6 @@ Double click on Gantt move to Output/Build window to line with Task Performance,
 
 
 ## 16) Enable/Disable "Build Timings" in pup-up context menu
-Do we need this?
-
-If slowdown is minimal, probably this is over-investing that need to be maintained.
 
 
 ## 17) PBM installation should enable "Build Timings"
@@ -185,6 +182,11 @@ Names format for Methods, Method Arguments, Class Members, Local Variables
 
 Method arguments as interfaces (currently Class.Method(Dictionary<int,int> arg), should be Class.Method(IDictionary<int,int> arg)
 
+
+## 23) Enable/Disable CPU and HDD Graphs
+Do we need this?
+
+If slowdown is minimal, probably this is over-investing that need to be maintained.
 
 .
 
