@@ -76,10 +76,14 @@ Suggested address: https://github.com/KrzysztofBuchacz/ParallelBuildsMonitor/wik
 ## 15) Remove trailing zeros (0) in front of build project order number (e.g. "001>")
 
 
-## 16) Run "Code Analysis" and fix errors/warnings
+## 16) First experience
+Is it possible just show PBM window instead of writing everywhere how to show it?
 
 
-## 17) Update marketplace page
+## 20) Run "Code Analysis" and fix errors/warnings
+
+
+## 21) Update marketplace page
 
 
 .
