@@ -1,6 +1,10 @@
 # Market Place
 https://marketplace.visualstudio.com/items?itemName=ivson4.ParallelBuildsMonitor-18691
 
+Schema:
+https://docs.microsoft.com/en-us/visualstudio/extensibility/vsix-extension-schema-2-0-reference?view=vs-2017
+
+
 ## Summary:
 * Need to be short begining the most important due to:
 https://marketplace.visualstudio.com/search?target=VS&category=Tools&vsVersion=&subCategory=Build&sortBy=Downloads
@@ -17,7 +21,19 @@ This Visual Studio extension vizualizes compilation process in form of horizonta
 
 It may be also used to check the current build status much easier than in Output window.
 
+
+
 ## UPDATED: Categories:
-Tools, Build, Performance
+Tools, Build, Performance, Other
+
+A lot of similar extensions are also in "Other" category, so let's add it.
+
+
 
 ## Tags:
+100 chars max
+
+CURRENT: <none>
+
+NEED TO BE UPDATED: Build, Performance, Dependency, Critical Path, Gantt, Times, Total Times
+
