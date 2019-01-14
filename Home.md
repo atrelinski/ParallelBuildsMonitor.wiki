@@ -24,6 +24,7 @@ List of planned changes to PBM in Random order
 ## 2) Create unit test to cover whole save to .png
 Is it possible?
 
+It is terribly needed, since .png now is pixel-perfect
 
 ## 3) DONE: Solution name in saved file name
 ![SlnInSavedFile](https://github.com/atrelinski/ParallelBuildsMonitor/blob/wiki/wiki/SlnInSavedFile.png)
@@ -95,10 +96,13 @@ Show vertical slider even if not necessary - Gantt looking strange without it
 - why PBM need to be clicked (opened first, but it is not enough) to collect data) - fix it
 
 
-## 20) Run "Code Analysis" and fix errors/warnings
+## 20) DONE: Polish Gantt chart
+Now, Gantt is pixel-perfect: Margins, spacing, no blur (background drawn first), graph not cross vertical line, text not overlap vertical line, border around (for save and on screen) and so on.
+
+## 30) Run "Code Analysis" and fix errors/warnings
 
 
-## 21) Update marketplace page
+## 31) Update marketplace page
 
 
 .
