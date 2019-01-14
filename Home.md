@@ -116,6 +116,10 @@ Show vertical slider even if not necessary - Gantt looking strange without it
 ## 20) DONE: Polish Gantt chart
 Now, Gantt is pixel-perfect: Margins, spacing, no blur (background drawn first), graph not cross vertical line, text not overlap vertical line, border around (for save and on screen) and so on.
 
+
+## 12) Update Readme.md
+
+
 ## 30) Run "Code Analysis" and fix errors/warnings
 
 
