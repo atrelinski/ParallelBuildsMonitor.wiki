@@ -11,7 +11,7 @@ https://marketplace.visualstudio.com/search?target=VS&category=Tools&vsVersion=&
 
 CURRENT: This Visual Studio extension vizualizes compilation process in form of horizontal bars diagram
 
-UPDATED: Visualizes compilation process, with project dependencies, critical path and timings.
+UPDATED: Visualizes compilation process, with project dependencies, critical path and timings in Gantt chart and .csv form.
 
 
 ## NEED TO BE UPDATED: Overview
