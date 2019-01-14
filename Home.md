@@ -81,11 +81,18 @@ Suggested address: https://github.com/KrzysztofBuchacz/ParallelBuildsMonitor/wik
 Is it possible just show PBM window instead of writing everywhere how to show it?
 
 
-## 16) Show Slider
+## 17) Show Slider
 Show vertical slider even if not necessary - Gantt looking strange without it
 
 
-## 17) DONE: Show Elapsed Times for projects in progress
+## 18) DONE: Show Elapsed Times for projects in progress
+
+
+## 19) Polishing
+- remove comment about division by zero in catch{}
+- add try{} catch{} for PBM initialization
+- add caption to empty PBM on first run
+- why PBM need to be clicked (opened first, but it is not enough) to collect data) - fix it
 
 
 ## 20) Run "Code Analysis" and fix errors/warnings
