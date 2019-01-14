@@ -10,6 +10,7 @@
 3) Click rebuild
 4) Wait until at least one project is finished, but not entire build.
 5) Activate/Show PBM window
+
 *Observed*:
 
 PBM empty
