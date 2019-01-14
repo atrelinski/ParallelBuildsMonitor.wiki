@@ -3,7 +3,23 @@
 #### B) Missing GettingStarted.txt when accessing through VS -> Extensions
 #### C) On some machines SDD/Rotational detection maybe is not working (no prof for this, just need to check)
 #### D) Fix CPU inconsistency. In header there is "Cores: 2" in summary there is "Done (53% of 4 CPUs)"
-#### E) Debug.Assert(false, "Missing project in finishedBuilds collection. Critical path will be drawn incorrectly!") followed by exception when: 1) Open VS 2) Start rebuild 3) Activate PBM window
+#### E) Empty PBM pane, even when pane is visible.
+*Path to reproduce:*
+1) Close VS with PBM window opened, but not visible because grouped with Output pane, and output pane visible active. This is the most common configuration how developers leave VS (build is activated automatically by build process)
+2) Open VS, do not activate PBM pane (it is next to Output pane)
+3) Click rebuild
+4) Wait until at least one project is finished, but not entire build.
+5) Activate/Show PBM window
+*Observed*:
+
+PBM empty
+
+Sometimes it is followed eg by:
+Missing Debug.Assert(false, "Missing project in finishedBuilds collection. Critical path will be drawn incorrectly!") followed by exception when: 1) Open VS 2) Start rebuild 3) Activate PBM window
+
+*Expected:*
+
+Until PBM Pane is closed, it should draw graph. Doesn't matter if PBM pane is fully visible on screen or not.
 #### F) DONE: Verify crash when resizing goes to 0
 
 .
