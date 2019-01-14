@@ -15,16 +15,20 @@ UPDATED: Visualizes compilation process, with project dependencies, critical pat
 
 
 ## NEED TO BE UPDATED: Overview
+CURRENT: 
 Parallel Builds Monitor window is available from menu: View->Other Windows->Parallel Builds Monitor.
 
 This Visual Studio extension vizualizes compilation process in form of horizontal bars diagram. It allows you to compare build times of projects compiled concurently and optimize number of parallel builds.
 
 It may be also used to check the current build status much easier than in Output window.
 
-
+UPDATED: 
+...
 
 ## UPDATED: Categories:
-Tools, Build, Performance, Other
+CURRENT: Tools, Build,
+
+UPDATED: Tools, Build, Performance, Other
 
 A lot of similar extensions are also in "Other" category, so let's add it.
 
@@ -35,5 +39,5 @@ A lot of similar extensions are also in "Other" category, so let's add it.
 
 CURRENT: <none>
 
-NEED TO BE UPDATED: Build, Performance, Dependency, Critical Path, Gantt, Times, Total Times
+UPDATED - Proposal: Build, Performance, Dependency, Critical Path, Gantt, Times, Total Times
 
