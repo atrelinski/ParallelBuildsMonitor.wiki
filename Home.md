@@ -1,5 +1,5 @@
 # Known issues
-#### A) Double new lines in ReleaseNotes.txt when accessing through VS -> Extensions
+#### A) UNABLE TO FIX: Double new lines in ReleaseNotes.txt when accessing through VS -> Extensions
 #### B) Missing GettingStarted.txt when accessing through VS -> Extensions
 #### C) On some machines SDD/Rotational detection maybe is not working (no prof for this, just need to check)
 #### D) Fix CPU inconsistency. In header there is "Cores: 2" in summary there is "Done (53% of 4 CPUs)"
