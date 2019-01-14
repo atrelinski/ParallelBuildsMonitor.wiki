@@ -6,7 +6,7 @@ https://docs.microsoft.com/en-us/visualstudio/extensibility/vsix-extension-schem
 
 
 ## Summary:
-* Need to be short begining the most important due to:
+Need to be short begining the most important due to:
 https://marketplace.visualstudio.com/search?target=VS&category=Tools&vsVersion=&subCategory=Build&sortBy=Downloads
 
 CURRENT: This Visual Studio extension vizualizes compilation process in form of horizontal bars diagram
