@@ -227,9 +227,14 @@ Method arguments as interfaces (currently Class.Method(Dictionary<int,int> arg),
 
 
 ## 23) Enable/Disable CPU and HDD Graphs
-Do we need this?
-
+Do we need this?  
 If slowdown is minimal, probably this is over-investing that need to be maintained.
+
+
+## 24) AsyncPackage
+Microsoft.VisualStudio.Shell.AsyncPackage  
+How to convert `Package` to  `AsyncPackage`
+https://docs.microsoft.com/en-us/visualstudio/extensibility/how-to-use-asyncpackage-to-load-vspackages-in-the-background?view=vs-2017
 
 .
 
