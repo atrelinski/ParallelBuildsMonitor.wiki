@@ -24,6 +24,7 @@ Missing Debug.Assert(false, "Missing project in finishedBuilds collection. Criti
 Until PBM Pane is closed, it should draw graph. Doesn't matter if PBM pane is fully visible on screen or not.
 #### F) DONE: Verify crash when resizing goes to 0
 #### G) GettingStarted.txt in .vsixmanifest doesn't makes that GettingStarted.txt content is automatically shown after installation (Path: Close VS, install PBM, Open VS). Link in "Extensions and Updates.." just open Notepad with GettingStarted.txt.
+#### H) "Clean Solution" change/break graph. It should clean it or leave unchanged, but instead it draw something strange (not corresponding to build). Oh.. wait! maybe it draw graph for cleaning process!?!? If that is the case Critical Path is wrong for it
 
 .
 
