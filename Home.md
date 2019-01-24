@@ -120,7 +120,10 @@ Show vertical slider even if not necessary - Gantt looking strange without it
 Now, Gantt is pixel-perfect: Margins, spacing, no blur (background drawn first), graph not cross vertical line, text not overlap vertical line, border around (for save and on screen) and so on.
 
 
-## 12) Update Readme.md
+## 21) Update Readme.md
+
+
+## 22) DONE: AsyncPackage
 
 
 ## 30) Run "Code Analysis" and fix errors/warnings
@@ -231,11 +234,8 @@ Method arguments as interfaces (currently Class.Method(Dictionary<int,int> arg),
 Do we need this?  
 If slowdown is minimal, probably this is over-investing that need to be maintained.
 
+## 24) Remove "DataModel.Instance.AllProjectsCount"
 
-## 24) AsyncPackage
-Microsoft.VisualStudio.Shell.AsyncPackage  
-How to convert `Package` to  `AsyncPackage`
-https://docs.microsoft.com/en-us/visualstudio/extensibility/how-to-use-asyncpackage-to-load-vspackages-in-the-background?view=vs-2017
 
 .
 
