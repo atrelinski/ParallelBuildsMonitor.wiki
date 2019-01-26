@@ -5,3 +5,7 @@
 
 ### PBM will show itself automatically after install  
 How to do it?
+
+### add caption to empty PBM on first run
+
+### why PBM need to be clicked (opened first, but it is not enough) to collect data) - fix it
