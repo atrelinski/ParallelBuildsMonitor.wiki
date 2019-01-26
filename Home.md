@@ -1,13 +1,17 @@
 # Known issues
 #### A) UNABLE TO FIX: Double new lines in ReleaseNotes.txt when accessing through VS -> Extensions
 Tried double space, slash, linux endline, <br/>.
-#### B) Missing GettingStarted.txt when accessing through VS -> Extensions
+#### B) DONE: Verify crash when resizing goes to 0
 #### C) DONE: On some machines SDD/Rotational detection maybe is not working (no prof for this, just need to check)
 #### D) DONE: Fix CPU inconsistency. In header there is "Cores: 2" in summary there is "Done (53% of 4 CPUs)"
 #### E) DONE: Assert/Crash/Empty PBM pane, even when pane is visible.
-#### F) DONE: Verify crash when resizing goes to 0
-#### G) GettingStarted.txt in .vsixmanifest doesn't makes that GettingStarted.txt content is automatically shown after installation (Path: Close VS, install PBM, Open VS). Link in "Extensions and Updates.." just open Notepad with GettingStarted.txt.
-#### H) DONE: "Clean Solution" change/break graph. It should clean it or leave unchanged, but instead it draw something strange (not corresponding to build). Oh.. wait! maybe it draw graph for cleaning process!?!? If that is the case Critical Path is wrong for it
+#### F) DONE: "Clean Solution" change/break graph.
+#### G) First run:
+Or provide GettingStarted.txt or make PBM acitivate itself after install.  
+NOTE:  
+Missing GettingStarted.txt when accessing through "VS -> Extensions"  
+GettingStarted.txt is also displayed in this small Installation window (when VS is closed)  
+GettingStarted.txt in .vsixmanifest doesn't makes that GettingStarted.txt content is automatically shown after installation (Path: Close VS, install PBM, Open VS). Link in "Extensions and Updates.." just open Notepad with GettingStarted.txt.
 
 .
 
