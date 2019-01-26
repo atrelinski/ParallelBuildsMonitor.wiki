@@ -6,7 +6,7 @@ Tried double space, slash, linux endline, <br/>.
 #### D) DONE: Fix CPU inconsistency. In header there is "Cores: 2" in summary there is "Done (53% of 4 CPUs)"
 #### E) DONE: Assert/Crash/Empty PBM pane, even when pane is visible.
 #### F) DONE: "Clean Solution" change/break graph.
-#### G) First run: [First run](https://github.com/atrelinski/ParallelBuildsMonitor/wiki/First-Run)
+#### G) First Experience, First run: [First run](https://github.com/atrelinski/ParallelBuildsMonitor/wiki/First-Run)
 
 .
 
@@ -71,18 +71,10 @@ Only VS English is supported!
 
 
 ## 14) REJECTED: Add Help page
-Help or maybe "Help and FAQ".
-
-Provide link under context menu
-
-Suggested address: https://github.com/KrzysztofBuchacz/ParallelBuildsMonitor/wiki (page need to be created first)
 
 
 ## 15) DONE: Remove trailing zeros (0) in front of build project order number (e.g. "001>")
 
-
-## 16) First experience
-Is it possible just show PBM window instead of writing everywhere how to show it?
 
 
 ## 17) Show Slider
