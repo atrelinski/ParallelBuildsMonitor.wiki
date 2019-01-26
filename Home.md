@@ -86,11 +86,9 @@ Show vertical slider even if not necessary - Gantt looking strange without it
 ## 18) DONE: Show Elapsed Times for projects in progress
 
 
-## 19) Polishing
-- remove comment about division by zero in catch{}
-- add try{} catch{} for PBM initialization
-- add caption to empty PBM on first run
-- why PBM need to be clicked (opened first, but it is not enough) to collect data) - fix it
+## 19) DONE: Polishing
+- DONE: remove comment about division by zero in catch{}
+- REJECTED - when crash happen there is nice call stack that allow to track problem: add try{} catch{} for PBM initialization
 
 
 ## 20) DONE: Polish Gantt chart
