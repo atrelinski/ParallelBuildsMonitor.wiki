@@ -6,15 +6,11 @@ Tried double space, slash, linux endline, <br/>.
 #### D) DONE: Fix CPU inconsistency. In header there is "Cores: 2" in summary there is "Done (53% of 4 CPUs)"
 #### E) DONE: Assert/Crash/Empty PBM pane, even when pane is visible.
 #### F) DONE: "Clean Solution" change/break graph.
-#### G) First run:
-Or provide GettingStarted.txt or make PBM acitivate itself after install.  
-NOTE:  
-- Missing GettingStarted.txt when accessing through "VS -> Extensions"  
-- GettingStarted.txt is also displayed in this small Installation window (when VS is closed)  
-- GettingStarted.txt in .vsixmanifest doesn't makes that GettingStarted.txt content is automatically shown after installation (Path: Close VS, install PBM, Open VS). Link in "Extensions and Updates.." just open Notepad with GettingStarted.txt.
+#### G) First run: [First run](https://github.com/atrelinski/ParallelBuildsMonitor/wiki/First-Run)
 
 .
 
+.
 
 # Planned changes to v1.8
 Goal for v1.8 is: *A) Save reports for comparison after improvements B) Reveal bottlenecks and their causes*
