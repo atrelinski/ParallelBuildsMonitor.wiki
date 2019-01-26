@@ -76,6 +76,8 @@ Only VS English is supported!
 ## 15) DONE: Remove trailing zeros (0) in front of build project order number (e.g. "001>")
 
 
+## 16) DONE: VS2019 support
+
 
 ## 17) Show Slider
 Show vertical slider even if not necessary - Gantt looking strange without it
@@ -149,12 +151,7 @@ List of planned changes to PBM in Random order
 ## 5) Menu as standard menu not as pop-up context menu
 
 
-## 6) Add tooltip explaining meaning "Done" numbers
-![Done](https://github.com/atrelinski/ParallelBuildsMonitor/blob/wiki/wiki/Done.png)
-
-
-## 7) Add average for HDD
-Is it possible?
+## 6) Ability to change counters resolution (e.g. in context menu)
 
 
 ## 8) Showing "Build Timing" under tool tip
@@ -165,9 +162,6 @@ Is it possible?
 
 
 ## 10) RAM usage
-
-
-## 11) VS2019 support
 
 
 ## 12) Collecting CPU and HDD performance in separate thread and in constant time intervals
@@ -195,7 +189,7 @@ Double click on Gantt move to Output/Build window to line with Task Performance,
 ## 20) Capture "Build Timing" for "Target" and "Project" categories
 
 
-## 21) Add BT remark to .csv report
+## 21) Add "Build Timing" remark to .csv report
 When solution has c++ project and "Build Timing" is Off, add remark to .csv about enabling it
 
 
