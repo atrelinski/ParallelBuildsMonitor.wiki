@@ -95,7 +95,7 @@ Show vertical slider even if not necessary - Gantt looking strange without it
 Now, Gantt is pixel-perfect: Margins, spacing, no blur (background drawn first), graph not cross vertical line, text not overlap vertical line, border around (for save and on screen) and so on.
 
 
-## 21) Update Readme.md
+## 21) DONE: Update Readme.md
 
 
 ## 22) DONE: AsyncPackage
