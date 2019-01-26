@@ -70,7 +70,7 @@ Only VS English is supported!
 ## 13) DONE: Better organize files and directories in Git
 
 
-## 14) Add Help page
+## 14) REJECTED: Add Help page
 Help or maybe "Help and FAQ".
 
 Provide link under context menu
