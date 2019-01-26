@@ -4,4 +4,4 @@
 - GettingStarted.txt in .vsixmanifest doesn't makes that GettingStarted.txt content is automatically shown after installation (Path: Close VS, install PBM, Open VS). Link in "Extensions and Updates.." just open Notepad with GettingStarted.txt.
 
 ### PBM will show itself automatically after install  
-Now to do it?
+How to do it?
