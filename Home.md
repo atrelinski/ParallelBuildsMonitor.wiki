@@ -24,10 +24,8 @@ List of planned changes to PBM in Random order
 ## 1) DONE: Create unit test to cover whole save to .csv
 
 
-## 2) Create unit test to cover whole save to .png
-Is it possible?
+## 2) DONE: Create unit test to cover whole save to .png
 
-It is terribly needed, since .png now is pixel-perfect
 
 ## 3) DONE: Solution name in saved file name
 ![SlnInSavedFile](https://github.com/atrelinski/ParallelBuildsMonitor/blob/wiki/wiki/SlnInSavedFile.png)
