@@ -77,8 +77,9 @@ Only VS English is supported!
 ## 16) DONE: VS2019 support
 
 
-## 17) Show Slider
-Show vertical slider even if not necessary - Gantt looking strange without it
+## 17) REJECTED: Show Slider
+Show vertical slider even if not necessary - Gantt looking strange without it  
+Unable to achieve this. All subwindows in VS works in the same way as current implementation of PBM window, so rejected.
 
 
 ## 18) DONE: Show Elapsed Times for projects in progress
