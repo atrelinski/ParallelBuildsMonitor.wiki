@@ -39,5 +39,5 @@ A lot of similar extensions are also in "Other" category, so let's add it.
 
 CURRENT: <none>
 
-UPDATED - Proposal: Build, Performance, Dependency, Critical Path, Gantt, Times, Total Time
+UPDATED: Compile, Build, Performance, Dependency, Critical Path, Gantt graph, Times, Total Time
 
