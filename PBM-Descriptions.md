@@ -11,13 +11,13 @@ UPDATED: Visualizes compilation process, with project dependencies, critical pat
 ## Tags:
 100 chars max
 
-CURRENT: <none>
+CURRENT: "none"
 
 UPDATED: Compile, Build, Performance, Dependency, Critical Path, Gantt graph, Times, Total Time
 
 
 ## More Info URL:
-CURRENT: <none>
+CURRENT: "none"
 
 UPDATED: https://marketplace.visualstudio.com/items?itemName=ivson4.ParallelBuildsMonitor-18691
 
