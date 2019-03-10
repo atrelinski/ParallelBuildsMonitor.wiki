@@ -1,14 +1,8 @@
-# Market Place
-https://marketplace.visualstudio.com/items?itemName=ivson4.ParallelBuildsMonitor-18691
-
-Schema:
+# 1) VSIX Schema:
 https://docs.microsoft.com/en-us/visualstudio/extensibility/vsix-extension-schema-2-0-reference?view=vs-2017
 
 
-## Summary:
-Need to be short begining the most important due to:
-https://marketplace.visualstudio.com/search?target=VS&category=Tools&vsVersion=&subCategory=Build&sortBy=Downloads
-
+## Description:
 CURRENT: This Visual Studio extension vizualizes compilation process in form of horizontal bars diagram
 
 UPDATED: Visualizes compilation process, with project dependencies, critical path and timings in Gantt chart and .csv form.
@@ -41,3 +35,14 @@ CURRENT: <none>
 
 UPDATED: Compile, Build, Performance, Dependency, Critical Path, Gantt graph, Times, Total Time
 
+
+# 2) Market Place
+https://marketplace.visualstudio.com/items?itemName=ivson4.ParallelBuildsMonitor-18691
+
+## Summary:
+Need to be short begining the most important due to:
+https://marketplace.visualstudio.com/search?target=VS&category=Tools&vsVersion=&subCategory=Build&sortBy=Downloads
+
+CURRENT: This Visual Studio extension vizualizes compilation process in form of horizontal bars diagram
+
+UPDATED: Visualizes compilation process, with project dependencies, critical path and timings in Gantt chart and .csv form.
