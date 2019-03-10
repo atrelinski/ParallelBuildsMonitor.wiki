@@ -33,6 +33,17 @@ CURRENT: This Visual Studio extension vizualizes compilation process in form of 
 
 UPDATED: Visualizes compilation process, with project dependencies, critical path and timings in Gantt chart and .csv form.
 
+
+
+## Categories:
+CURRENT: Tools, Build,
+
+UPDATED: Tools, Build, Performance, Other
+
+A lot of similar extensions are also in "Other" category, so let's add it.
+
+
+
 ## NEED TO BE UPDATED: Overview
 CURRENT: 
 Parallel Builds Monitor window is available from menu: View->Other Windows->Parallel Builds Monitor.
@@ -43,13 +54,5 @@ It may be also used to check the current build status much easier than in Output
 
 UPDATED: 
 ...
-
-
-## UPDATED: Categories:
-CURRENT: Tools, Build,
-
-UPDATED: Tools, Build, Performance, Other
-
-A lot of similar extensions are also in "Other" category, so let's add it.
 
 
