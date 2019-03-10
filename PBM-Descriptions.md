@@ -59,6 +59,15 @@ Parallel Builds Monitor is professional tool to track bottlenecks of Build proce
 
 Main features are:
 - live Gantt chart
+- CPU and HDD Usage graphs
+- Critical Path for build
+- Save graph as .png and .csv
+- Show Elapsed Times for projects and whole compilation
+
+
+(PBM image that shows PBM in VS with Output tab next to it)
+
+
 ...
 
 Installation NEED TO BE UPDATED:
@@ -68,3 +77,6 @@ Installation NEED TO BE UPDATED:
 3) Show Parallel Builds Monitor by clicking: Visual Studio->Menu->View->Other Windows->Parallel Builds Monitor.
 
 
+
+BUILD TIMINGS:
+- Saving "Build Timing" to csv
