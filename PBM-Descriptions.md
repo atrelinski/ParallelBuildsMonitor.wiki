@@ -80,3 +80,5 @@ Installation NEED TO BE UPDATED:
 
 BUILD TIMINGS:
 - Saving "Build Timing" to csv
+
+(supplement how to turn it on + picture)
