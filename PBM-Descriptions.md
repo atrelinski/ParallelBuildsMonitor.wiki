@@ -52,7 +52,19 @@ This Visual Studio extension vizualizes compilation process in form of horizonta
 
 It may be also used to check the current build status much easier than in Output window.
 
-UPDATED: 
+
+NEED TO BE UPDATED: 
+
+Parallel Builds Monitor is professional tool to track bottlenecks of Build process.
+
+Main features are:
+- live Gantt chart
 ...
+
+Installation NEED TO BE UPDATED:
+
+1) Download Parallel Builds Monitor by clicking "Download" button on top of page
+2) Double click on downloaded and follow installation process
+3) Show Parallel Builds Monitor by clicking: Visual Studio->Menu->View->Other Windows->Parallel Builds Monitor.
 
 
