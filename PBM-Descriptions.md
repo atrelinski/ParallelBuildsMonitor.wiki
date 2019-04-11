@@ -64,11 +64,7 @@ Main features are:
 - Save graph as .png and .csv
 - Show Elapsed Times for projects and whole compilation
 
-
-(PBM image that shows PBM in VS with Output tab next to it)
-
-
-...
+![](https://github.com/atrelinski/ParallelBuildsMonitor/blob/wiki/wiki/pbm.PNG)
 
 INSTALLATION:
 1) Install Parallel Builds Monitor through Extensions and Updates in Visual Studio (in Tools menu) or by downloading from here and installing.
@@ -85,7 +81,7 @@ It provide information about such steps like:
 - time spend on pre-build and post-build step
 - and about 17th other steps that impact compilation process
 
-(image needed!)
+![](https://github.com/atrelinski/ParallelBuildsMonitor/blob/wiki/wiki/BuildTimingCsv.png)
 
 To have "Build Timing" times in report you must turn on Build Timing option by selecting: Menu Tools → Options → Projects and Solutions → VC++ Project Settings → Build Timing in Visual Studio.
 
