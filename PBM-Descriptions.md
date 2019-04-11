@@ -77,6 +77,7 @@ INSTALLATION:
 
 
 BUILD TIMING:
+
 "Build Timing" option is feature that provide much more detailed info about time about steps of compilation process. It is available only for C++ projects and English version of Visual Studio.
 It provide information about such steps like:
 - compilation time
