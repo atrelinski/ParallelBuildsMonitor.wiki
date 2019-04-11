@@ -53,7 +53,7 @@ This Visual Studio extension vizualizes compilation process in form of horizonta
 It may be also used to check the current build status much easier than in Output window.
 
 
-NEED TO BE UPDATED: 
+UPDATED: 
 
 Parallel Builds Monitor is professional tool to track bottlenecks of Build process.
 
@@ -70,15 +70,21 @@ Main features are:
 
 ...
 
-Installation NEED TO BE UPDATED:
-
-1) Download Parallel Builds Monitor by clicking "Download" button on top of page
-2) Double click on downloaded and follow installation process
-3) Show Parallel Builds Monitor by clicking: Visual Studio->Menu->View->Other Windows->Parallel Builds Monitor.
+INSTALLATION:
+1) Install Parallel Builds Monitor through Extensions and Updates in Visual Studio (in Tools menu) or by downloading from here and installing.
+2) Show Parallel Builds Monitor by clicking: Visual Studio->Menu->View->Other Windows->Parallel Builds Monitor.
 
 
 
-BUILD TIMINGS:
-- Saving "Build Timing" to csv
+BUILD TIMING:
+"Build Timing" option is feature that provide much more detailed info about time about steps of compilation process. It is available only for C++ projects and English version of Visual Studio.
+It provide information about such steps like:
+- compilation time
+- linking time
+- time spend on pre-build and post-build step
+- and about 17th other steps that impact compilation process
 
-(supplement how to turn it on + picture)
+(image needed!)
+
+To have "Build Timing" times in report you must turn on Build Timing option by selecting: Menu Tools → Options → Projects and Solutions → VC++ Project Settings → Build Timing in Visual Studio.
+
