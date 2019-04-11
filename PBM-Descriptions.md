@@ -44,7 +44,7 @@ A lot of similar extensions are also in "Other" category, so let's add it.
 
 
 
-## NEED TO BE UPDATED: Overview
+## Overview:
 CURRENT: 
 Parallel Builds Monitor window is available from menu: View->Other Windows->Parallel Builds Monitor.
 
