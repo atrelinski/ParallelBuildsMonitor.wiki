@@ -60,7 +60,7 @@ Parallel Builds Monitor is professional tool to track bottlenecks of Build proce
 Main features are:
 - live Gantt chart
 - CPU and HDD Usage graphs
-- Critical Path for build
+- Critical Path for build (project dependencies)
 - Save graph as .png and .csv
 - Show Elapsed Times for projects and whole compilation
 
